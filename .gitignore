@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Playwright CLI runtime
+.playwright/
+
+# Playwright MCP runtime
+.playwright-mcp/
+
+# Test artifacts
+playwright-report/
+test-results/
+blob-report/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
